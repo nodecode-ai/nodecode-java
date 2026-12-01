@@ -10,6 +10,8 @@ Uses `java.net.http.HttpClient` and an internal RFC 8259 JSON codec only - no Ok
 
 ## Install
 
+Published on [Maven Central](https://central.sonatype.com/artifact/ai.nodecode/nodecode-java) as `ai.nodecode:nodecode-java:0.1.0`.
+
 ### Maven
 
 ```xml
@@ -89,6 +91,7 @@ Cyber v1 thinks first, and `maxTokens` covers both thinking and final output. Pa
 
 ## Documentation
 
+- [Maven Central (`ai.nodecode:nodecode-java`)](https://central.sonatype.com/artifact/ai.nodecode/nodecode-java)
 - [Nodecode](https://nodecode.ai/)
 - [Cyber v1](https://nodecode.ai/cyber)
 - [Cyber v1 API quickstart](https://nodecode.ai/docs/cyber)
